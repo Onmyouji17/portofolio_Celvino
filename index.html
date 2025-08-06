@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portofolio - Celvino</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header>
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg fixed-top" style="background-color: #37b9b9">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">
+            <img src="img/pu.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top" />
+            Celvino
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="#about">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#portofolio">Portofolio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#kontak">Kontak</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Hero -->
+      <section class="hero py-4 bg-light" style="margin-top: 56px;">
+        <!-- margin-top untuk menghindari navbar fixed menutupi -->
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-6">
+              <h1>
+  <span id="typing-text"></span><span class="cursor">|</span>
+</h1>
+
+<script>
+  const text = "CELVINO ARYA DWI";
+  const typingText = document.getElementById("typing-text");
+  const cursor = document.querySelector(".cursor");
+
+  let index = 0;
+
+  function type() {
+    if (index < text.length) {
+      typingText.textContent += text.charAt(index);
+      index++;
+      setTimeout(type, 150); // kecepatan ketik (ms)
+    } else {
+      // Setelah selesai, bisa membuat cursor berkedip atau animasi lain
+      cursor.style.animation = "blink 1s step-start 0s infinite";
+    }
+  }
+
+  // Animasi cursor blink CSS (tambahkan di style)
+  const style = document.createElement("style");
+  style.innerHTML = `
+    .cursor {
+      font-weight: bold;
+      animation: blink 1s step-start infinite;
+    }
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+  `;
+  document.head.appendChild(style);
+
+  // Mulai animasi ketik setelah halaman siap
+  window.onload = () => {
+    typingText.textContent = "";
+    type();
+  };
+</script>
+ <p class="lead">Seorang Pelajar SMK KRIAN 1 Suka Mengedit Foto</p>
+    <a href="#portofolio" class="btn btn-light mt-3">Lihat Portofolio</a>
+    </div>
+  <div class="col-md-6 text-center">
+    <img
+      src="img/ww.png"
+    alt="Foto Profil"
+         class="img-fluid mb-2"
+      style="max-width: 85%"
+              />
+          
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+<style>
+  #typing-text {
+    color: rgba(145, 212, 69, 0.918); /* Ganti 'red' dengan warna lain seperti blue, green, #ff6600, dll */
+  }
+</style>
+
+
+    <!-- Main Content -->
+    <main>
+      
+      <!-- Tentang Saya -->
+      <section id="about" class="py-5">
+        <div class="container pt-4">
+          <h2 class="text-center mb-4">Tentang Saya</h2>
+          <div class="row justify-content-center">
+            <div class="col-md-8">
+              <p>
+                Saya adalah seorang Pelajar SMK KRIAN 1. Saya suka menganalisis aplikasi web seperti Canva, Capcut, Snapseed, dan Figma.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portofolio -->
+      <section id="portofolio" class="py-5 bg-light">
+        <div class="container pt-4">
+          <h2 class="text-center mb-5">Toko Sepatu</h2>
+          <div class="row g-4">
+            <!-- Kolom 1 -->
+            <div class="col-md-4">
+              <div class="card portfolio-card">
+                <img src="img/tn-logo (1).jpg" class="card-img-top" alt="Project 1" style="height: 120px; object-fit: cover" />
+                <div class="card-body">
+                  <h5 class="card-title">Nike TN</h5>
+                  <p class="card-text">website untuk menjual sepatu Nike  </p>
+                  <a href="#" class="btn btn-primary">Lihat Aplikasi</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Kolom 2 -->
+            <div class="col-md-4">
+              <div class="card portfolio-card">
+                <img src="img/dw.png-removebg-preview.png" class="card-img-top" alt="Project 2" style="height: 200px; object-fit: cover" />
+                <div class="card-body">
+                  <h5 class="card-title">Adidas</h5>
+                  <p class="card-text">
+                    website untuk menjual sepatu adidas
+                  </p>
+                  <a href="#" class="btn btn-primary">Lihat Aplikasi</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Kolom 3 -->
+            <div class="col-md-4">
+              <div class="card portfolio-card">
+                <img src="img/puma.png.png" class="card-img-top" alt="Project 3" style="height: 250px; object-fit: cover" />
+                <div class="card-body">
+                  <h5 class="card-title">Puma</h5>
+                  <p class="card-text">Website Untuk menjual sepatu Puma.</p>
+                  <a href="#" class="btn btn-primary">Lihat Aplikasi</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pengalaman & Lainnya -->
+      <section id="pengalaman" class="py-5 bg-light">
+        <div class="container pt-4">
+          <h2 class="text-center mb-5">Pengalaman & Lainnya</h2>
+          <div class="row g-4">
+            <!-- Kolom 1 -->
+            <div class="col-md-4">
+              <div class="card portfolio-card">
+                <img src="img/wr.png.jpeg" class="card-img-top" alt="Project 4" style="height: 190px; object-fit: cover" />
+                <div class="card-body">
+                  <h5 class="card-title">Praktek Kerja Lapangan (PKL)</h5>
+                  <p class="card-text">
+                    Kenang-kenangan selama kelas 10. Saya mendapatkan pengalaman PKL selama 6 bulan di Broadcast SMK KRIAN 1 dan di Puskesmas Tulangan.
+                  </p>
+                  <a href="#" class="btn btn-primary">Lihat Aplikasi</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Kolom 2 -->
+            <div class="col-md-4">
+              <div class="card portfolio-card">
+                <img src="img/pp.jpg" class="card-img-top" alt="Project 5" style="height: 190px; object-fit: cover" />
+                <div class="card-body">
+                  <h5 class="card-title">Tugas Pak Fahri</h5>
+                  <p class="card-text">Yaitu tugas-tugas Pak Fahri selama kelas 10 sampai kelas 12.</p>
+                  <a href="#" class="btn btn-primary">Lihat Aplikasi</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Kolom 3 -->
+            <div class="col-md-4">
+              <div class="card portfolio-card">
+                <img src="img/wer.png.jpeg" class="card-img-top" alt="Project 6" style="height: 190px; object-fit: cover" />
+                <div class="card-body">
+                  <h5 class="card-title">Hobby</h5>
+                  <p class="card-text">Ini adalah sekadar hobi kecil saya yaitu mountaineering.</p>
+                  <a href="#" class="btn btn-primary">Lihat Aplikasi</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Kontak -->
+      <section id="kontak" class="py-5 bg-light text-center">
+        <div class="container">
+          <h2 class="mb-3">Kontak</h2>
+          <p class="mb-4 text-muted">Silakan hubungi saya melalui media sosial berikut</p>
+          <div class="d-flex justify-content-center gap-4 flex-wrap">
+            <a href="https://wa.me/6289530521053" target="_blank" class="text-decoration-none text-primary">
+              <i class="bi bi-whatsapp"></i><br />
+              Whatsapp
+            </a>
+            <a href="mailto:Ardipratama0703@gmail.com" target="_blank" class="text-decoration-none text-primary">
+              <i class="bi bi-envelope-at"></i><br />
+              Email
+            </a>
+            <a href="https://www.instagram.com/clexxsz?igsh=MWtlMHBpMmE1OXkxOA==" target="_blank" class="text-decoration-none text-danger">
+              <i class="bi bi-instagram"></i><br />
+              Instagram
+            </a>
+          </div>
+        </div>
+
+      <main><!-- Footer -->
+<footer class="py-3">
+  <div
+    class="container d-flex justify-content-between align-items-center flex-column flex-md-row"
+  >
+    <!-- Sisi Kiri Teks-->
+    <p class="mb-2 mb-md-0">© 2025 Celvino Arya Dwi Febriananda</p>
+
+    <!-- Sisi Kanan Ikon Sosmed-->
+    <div>
+      <a href="https://github.com/Onmyouji17" target="_blank">
+        <i class="bi bi-github fs-5"></i>
+      </a>
+    </div>
+  </div>
+</footer>
+    </main>
+      </section>
+
